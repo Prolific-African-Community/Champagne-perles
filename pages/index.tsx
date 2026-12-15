@@ -47,7 +47,7 @@ type RSVPSubmitPayload = {
 };
 
 /* ----------------------------- Data ------------------------------ */
-const WEDDING_DATE_ISO = "2027-01-02T16:00:00+01:00";
+const WEDDING_DATE_ISO = "2027-01-02T17:00:00Z";
 
 const CEREMONY_AGENDA: CeremonyDay[] = [
   {
@@ -83,7 +83,7 @@ const CEREMONY_AGENDA: CeremonyDay[] = [
     subtitle: "Église + Réception",
     items: [
       {
-        time: "16:00",
+        time: "17:00",
         title: "Mariage à l’église",
         details: "Cérémonie religieuse — arrivée recommandée 15 min avant.",
       },
