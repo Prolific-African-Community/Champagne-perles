@@ -147,9 +147,9 @@ const DAYS: Day[] = [
     navDate: "Jeudi 31",
     navTitle: "Lac Rose & Saly",
     date: "Jeudi 31 décembre",
-    title: "Lac Rose, Saly & réveillon",
+    title: "Lac Rose & Saly",
     summary:
-      "Départ de Dakar, passage au Lac Rose, installation à Saly puis réveillon au Keparanga.",
+      "Départ de Dakar, passage au Lac Rose, installation à Saly puis soirée libre.",
     place: "Lac Rose · Saly",
     transport: "minibus",
     energy: "festif",
@@ -189,29 +189,13 @@ const DAYS: Day[] = [
         caption: "Villa Ansaly",
       },
       {
-        time: "21:30–22:00",
-        title: "Départ vers Keparanga",
-        details: "Transport groupé en minibus vers le réveillon.",
-      },
-      {
-        time: "22:00–02:00",
-        title: "Réveillon à l’Hôtel Keparanga",
-        details:
-          "Soirée du Nouvel An. Sur place, chacun gère son dîner, ses consommations et son rythme.",
-        image: "/private-keparanga-night.png",
-        caption: "Keparanga · réveillon",
-      },
-      {
-        time: "Retour nuit",
-        title: "Villa Ansaly",
-        details: "Retour organisé en minibus vers la villa.",
+        time: "Soirée",
+        title: "Soirée libre",
+        details: "Aucun programme ni transport organisé en soirée.",
       },
     ],
     notes: [
       "Prévoir un sac facilement accessible pour l’arrivée à Saly.",
-      "Le réveillon est organisé à Keparanga, mais chacun gère ses choix sur place.",
-      "Retour prévu en minibus vers la villa.",
-      "Rythme libre après l’installation.",
     ],
   },
   {
@@ -297,7 +281,7 @@ const DAYS: Day[] = [
         
       },
       {
-        time: "16:00",
+        time: "17:00",
         title: "Mariage à l’église",
         details: "Cérémonie religieuse.",
       },
