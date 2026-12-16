@@ -266,7 +266,7 @@ const DAYS: Day[] = [
         
       },
       {
-        time: "16:00",
+        time: "17:00",
         title: "Mariage à l’église",
         details: "Cérémonie religieuse.",
       },
